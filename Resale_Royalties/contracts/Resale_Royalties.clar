@@ -215,7 +215,6 @@
     (ok true)
   )
 )
-
 ;; Update platform fee (contract owner only)
 (define-public (set-platform-fee (new-fee-bps uint))
   (begin
