@@ -45,7 +45,6 @@
   { token-id: uint }
   { count: uint }
 )
-
 ;; Track accumulated royalties for creators
 (define-map creator-royalties
   { creator: principal }
