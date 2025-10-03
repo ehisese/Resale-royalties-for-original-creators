@@ -29,7 +29,6 @@
     total-sales: uint
   }
 )
-
 ;; Track sales history
 (define-map sales-history
   { token-id: uint, sale-id: uint }
