@@ -224,7 +224,6 @@
     (ok true)
   )
 )
-
 ;; Withdraw accumulated royalties (for creators)
 (define-public (withdraw-royalties)
   (let
