@@ -199,7 +199,6 @@
     })
   )
 )
-
 ;; Transfer NFT without sale (gift/transfer)
 (define-public (transfer-nft (token-id uint) (recipient principal))
   (let
