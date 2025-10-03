@@ -117,7 +117,6 @@
     (ok true)
   )
 )
-
 ;; Execute a resale with automatic royalty payment
 (define-public (execute-sale (token-id uint) (buyer principal) (sale-price uint))
   (let
