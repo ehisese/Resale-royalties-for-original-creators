@@ -92,7 +92,6 @@
 )
 
 ;; Public functions
-
 ;; Mint new NFT with royalty settings
 (define-public (mint-nft (token-id uint) (royalty-bps uint))
   (begin
