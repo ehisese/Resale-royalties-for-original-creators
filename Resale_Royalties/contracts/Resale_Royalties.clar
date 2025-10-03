@@ -40,7 +40,6 @@
     timestamp: uint
   }
 )
-
 ;; Counter for sale IDs per token
 (define-map sale-counters
   { token-id: uint }
